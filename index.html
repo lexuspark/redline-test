@@ -329,22 +329,25 @@ header {
 .fleet-slider {
     position: relative;
 }
-
-.fleet-image {
-    height: 590px;
-    position: relative;
-    overflow: hidden;
-    background: #ddd;
-}
-
 .fleet-image {
     height: 590px;
     position: relative;
     overflow: hidden;
     background: #e8e7e3;
 }
+
+.fleet-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain !important;
+    object-position: center;
+    transform: none !important;
+    transition: opacity .3s;
+}
+
 .fleet-image:hover img {
-    transform: scale(1.025);
+    transform: none !important;
 }
 
 .fleet-caption {
