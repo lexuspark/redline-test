@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REDLINE — Ваш маршрут. Наш пріоритет.</title>
+<meta name="description" content="REDLINE — міжнародні та міжміські перевезення. Комфортні індивідуальні поїздки.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f7f6f3;color:#171717;font-family:"DM Sans",Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+header{height:90px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #dedbd5}
+.logo{font:400 29px "Playfair Display",serif;letter-spacing:.24em;color:#a71920;border-bottom:2px solid #a71920;padding-bottom:7px}
+nav{display:flex;gap:32px;font-size:12px;color:#555}
+.header-link{font-size:11px;border-bottom:1px solid #a71920;padding-bottom:9px}
+.hero{padding:75px 6% 0;display:grid;grid-template-columns:.9fr 1.1fr;gap:5%}
+.copy{padding:35px 0}
+.eyebrow{font-size:9px;letter-spacing:.2em;font-weight:700;color:#a71920;margin-bottom:26px}
+h1,h2{font:400 clamp(48px,6vw,82px)/1.05 "Playfair Display",Georgia,serif;letter-spacing:-.03em}
+h1 em,h2 em{color:#a71920}
+.lead{font-size:14px;line-height:1.9;color:#77736e;max-width:390px}
+.button{display:inline-block;background:#171717;color:white;padding:18px 23px;font-size:11px;margin-top:25px}
+.button span{color:#e6a3a3;margin-left:20px}
+.visual{min-height:470px;background:#292929 url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=85") center/cover;position:relative}
+.visual-caption{position:absolute;bottom:25px;left:25px;color:white;font-size:9px;letter-spacing:.15em}
+.hero-bottom{grid-column:1/-1;border-top:1px solid #dedbd5;padding:20px 0;display:flex;gap:25px;font-size:8px;letter-spacing:.15em;color:#777}
+.hero-bottom b{color:#a71920}
+section{padding:100px 10%}
+.intro{display:grid;grid-template-columns:1fr 2fr 1.2fr;gap:30px;border-bottom:1px solid #dedbd5}
+h2{font-size:clamp(40px,5vw,62px)}
+.aside{align-self:end;color:#77736e;font-size:12px;line-height:1.9}
+.services{background:#efeee9}
+.heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:45px}
+.heading>p{max-width:230px;color:#777;font-size:12px;line-height:1.8}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{min-height:340px;padding:27px;background:white;display:flex;flex-direction:column;justify-content:space-between}
+.card:first-child{background:#242627;color:white}
+.card:nth-child(2){background:#e2ded7}
+.card h3{font:400 30px/1.2 "Playfair Display",serif}
+.card p{font-size:11px;line-height:1.8;opacity:.75}
+.card a{font-size:10px;border-bottom:1px solid #a71920;padding-bottom:9px;align-self:flex-start}
+.number{font-size:9px;letter-spacing:.15em;color:#a71920}
+.quote{background:#1d1e1f;color:white;text-align:center;padding:90px 20px}
+.quote p{font:400 clamp(30px,4vw,52px)/1.3 "Playfair Display",serif}
+.quote em{color:#d47b7f}
+.process{display:grid;grid-template-columns:1fr 2fr;gap:35px}
+.step{display:grid;grid-template-columns:65px 1fr;padding:24px 0;border-top:1px solid #dedbd5}
+.step strong{font:24px "Playfair Display",serif;color:#a71920}
+.step h3{font-size:14px;font-weight:500;margin:0 0 8px}
+.step p{font-size:11px;color:#777;line-height:1.8}
+.contact{background:#a71920;color:white;display:grid;grid-template-columns:1fr 1fr;gap:12%}
+.contact .eyebrow{color:#f1caca}
+.contact h2 em{color:#f1caca}
+.contact p{font-size:12px;line-height:1.8;color:#f1dede}
+form label{display:block;font-size:9px;letter-spacing:.12em;margin-bottom:20px}
+input{display:block;width:100%;padding:13px 0;background:transparent;border:0;border-bottom:1px solid #ffffff80;color:white;font:13px "DM Sans",sans-serif}
+input::placeholder{color:#ffffff99}
+form button{width:100%;padding:18px;background:white;color:#171717;border:0;font-weight:600;cursor:pointer}
+form small{display:block;font-size:9px;line-height:1.6;color:#f1dede;margin-top:12px}
+footer{padding:35px 6%;display:flex;justify-content:space-between;align-items:center;gap:20px}
+footer small{font-size:9px;color:#777}
+@media(max-width:800px){
+ header{height:75px}nav{display:none}.hero{grid-template-columns:1fr;padding-top:35px}
+ .visual{min-height:320px}.hero-bottom{font-size:7px;gap:12px}
+ section{padding:70px 7%}.intro,.process{grid-template-columns:1fr;gap:20px}
+ .heading{display:block}.cards{grid-template-columns:1fr}.card{min-height:280px}
+ .contact{grid-template-columns:1fr;gap:30px}footer{flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+
+<header>
+<a class="logo" href="#home">REDLINE</a>
+<nav>
+<a href="#services">Послуги</a>
+<a href="#about">Про нас</a>
+<a href="#process">Як це працює</a>
+<a href="#contact">Контакти</a>
+</nav>
+<a class="header-link" href="#contact">Замовити поїздку ↗</a>
+</header>
+
+<main id="home">
+<div class="hero">
+<div class="copy">
+<p class="eyebrow">ПЕРСОНАЛЬНІ ПОЇЗДКИ БЕЗ ЗАЙВОГО</p>
+<h1>Ваш маршрут.<br><em>Наш пріоритет.</em></h1>
+<p class="lead">Міжнародні та міжміські перевезення з увагою до кожної деталі. Комфортна дорога починається з правильного сервісу.</p>
+<a class="button" href="#contact">Замовити автомобіль <span>↗</span></a>
+</div>
+<div class="visual"><div class="visual-caption">REDLINE / PRIVATE TRANSFER</div></div>
+<div class="hero-bottom">
+<span>МІЖМІСЬКІ ПЕРЕВЕЗЕННЯ</span><b>●</b><span>МІЖНАРОДНІ МАРШРУТИ</span>
+</div>
+</div>
+
+<section class="intro" id="about">
+<div class="eyebrow">01 / ПРО REDLINE</div>
+<div><p class="eyebrow">ПОДОРОЖУЙТЕ З КОМФОРТОМ</p>
+<h2>Не просто дістатися.<br><em>Приїхати з комфортом.</em></h2></div>
+<p class="aside">REDLINE — сервіс індивідуальних перевезень для тих, хто цінує свій час, спокій і передбачуваність у дорозі.</p>
+</section>
+
+<section class="services" id="services">
+<div class="heading"><div><p class="eyebrow">НАШІ МОЖЛИВОСТІ</p>
+<h2>Маршрут, який<br><em>працює на вас.</em></h2></div>
+<p>Обирайте напрямок — про решту подбаємо ми.</p></div>
+<div class="cards">
+<article class="card"><span class="number">01</span><div><p>БЕЗ МЕЖ</p><h3>Міжнародні<br>перевезення</h3><p>Поїздки між країнами — зручний формат подорожі від дверей до дверей.</p><a href="#contact">Обговорити маршрут ↗</a></div></article>
+<article class="card"><span class="number">02</span><div><p>У ВАШОМУ РИТМІ</p><h3>Міжміські<br>перевезення</h3><p>Комфортні поїздки між містами для роботи, відпочинку та особистих справ.</p><a href="#contact">Обговорити маршрут ↗</a></div></article>
+<article class="card"><span class="number">03</span><div><p>ІНДИВІДУАЛЬНИЙ ПІДХІД</p><h3>Персональний<br>трансфер</h3><p>Погоджуємо час, місце подачі та деталі поїздки відповідно до ваших планів.</p><a href="#contact">Обговорити поїздку ↗</a></div></article>
+</div>
+</section>
+
+<div class="quote"><p>Хороша поїздка — це коли<br>ви <em>насолоджуєтесь дорогою,</em><br>а не думаєте про неї.</p></div>
+
+<section class="process" id="process">
+<div class="eyebrow">02 / ПРОСТО І ЗРУЧНО</div>
+<div><p class="eyebrow">ТРИ КРОКИ ДО ПОЇЗДКИ</p>
+<h2>Від запиту<br><em>до пункту призначення.</em></h2>
+<div class="step"><strong>01</strong><div><h3>Залишаєте запит</h3><p>Повідомте, звідки та куди плануєте їхати, а також бажану дату.</p></div></div>
+<div class="step"><strong>02</strong><div><h3>Узгоджуємо деталі</h3><p>Обговорюємо маршрут, час, умови та вартість поїздки.</p></div></div>
+<div class="step"><strong>03</strong><div><h3>Вирушаєте в дорогу</h3><p>У погоджений час автомобіль подається у визначене місце.</p></div></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div><p class="eyebrow">ВАША НАСТУПНА ПОЇЗДКА ПОЧИНАЄТЬСЯ ТУТ</p>
+<h2>Куди<br><em>вирушаємо?</em></h2>
+<p>Розкажіть про свій маршрут — допоможемо спланувати поїздку.</p></div>
+<form id="request">
+<label>ВАШЕ ІМ’Я<input required name="name" placeholder="Як до вас звертатися?"></label>
+<label>НОМЕР ТЕЛЕФОНУ<input required name="phone" type="tel" placeholder="+380 ..."></label>
+<label>МАРШРУТ<input required name="route" placeholder="Звідки → Куди"></label>
+<button type="submit">Надіслати запит ↗</button>
+<small>Демонстраційна форма. Реальне надсилання заявок підключимо перед запуском.</small>
+</form>
+</section>
+</main>
+
+<footer>
+<a class="logo" href="#home">REDLINE</a>
+<small>МІЖНАРОДНІ ТА МІЖМІСЬКІ ПЕРЕВЕЗЕННЯ</small>
+<small>© 2026 REDLINE. Усі права захищені.</small>
+</footer>
+
+<script>
+document.getElementById("request").addEventListener("submit",function(e){
+e.preventDefault();
+alert("Дякуємо! Це демонстраційна форма. Реальне надсилання заявок підключимо перед запуском.");
+});
+</script>
+</body>
+</html>
