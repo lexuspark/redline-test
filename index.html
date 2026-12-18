@@ -2,157 +2,1589 @@
 <html lang="uk">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>REDLINE — Ваш маршрут. Наш пріоритет.</title>
-<meta name="description" content="REDLINE — міжнародні та міжміські перевезення. Комфортні індивідуальні поїздки.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8f7f4">
+<title>REDLINE — Premium Transfers</title>
+<meta name="description" content="REDLINE — преміальні індивідуальні трансфери Україною та Європою. Бізнес і преміум-клас, персональний водій, комфорт і приватність.">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#f7f6f3;color:#171717;font-family:"DM Sans",Arial,sans-serif}
-a{color:inherit;text-decoration:none}
-header{height:90px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #dedbd5}
-.logo{font:400 29px "Playfair Display",serif;letter-spacing:.24em;color:#a71920;border-bottom:2px solid #a71920;padding-bottom:7px}
-nav{display:flex;gap:32px;font-size:12px;color:#555}
-.header-link{font-size:11px;border-bottom:1px solid #a71920;padding-bottom:9px}
-.hero{padding:75px 6% 0;display:grid;grid-template-columns:.9fr 1.1fr;gap:5%}
-.copy{padding:35px 0}
-.eyebrow{font-size:9px;letter-spacing:.2em;font-weight:700;color:#a71920;margin-bottom:26px}
-h1,h2{font:400 clamp(48px,6vw,82px)/1.05 "Playfair Display",Georgia,serif;letter-spacing:-.03em}
-h1 em,h2 em{color:#a71920}
-.lead{font-size:14px;line-height:1.9;color:#77736e;max-width:390px}
-.button{display:inline-block;background:#171717;color:white;padding:18px 23px;font-size:11px;margin-top:25px}
-.button span{color:#e6a3a3;margin-left:20px}
-.visual{min-height:470px;background:#292929 url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=85") center/cover;position:relative}
-.visual-caption{position:absolute;bottom:25px;left:25px;color:white;font-size:9px;letter-spacing:.15em}
-.hero-bottom{grid-column:1/-1;border-top:1px solid #dedbd5;padding:20px 0;display:flex;gap:25px;font-size:8px;letter-spacing:.15em;color:#777}
-.hero-bottom b{color:#a71920}
-section{padding:100px 10%}
-.intro{display:grid;grid-template-columns:1fr 2fr 1.2fr;gap:30px;border-bottom:1px solid #dedbd5}
-h2{font-size:clamp(40px,5vw,62px)}
-.aside{align-self:end;color:#77736e;font-size:12px;line-height:1.9}
-.services{background:#efeee9}
-.heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:45px}
-.heading>p{max-width:230px;color:#777;font-size:12px;line-height:1.8}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.card{min-height:340px;padding:27px;background:white;display:flex;flex-direction:column;justify-content:space-between}
-.card:first-child{background:#242627;color:white}
-.card:nth-child(2){background:#e2ded7}
-.card h3{font:400 30px/1.2 "Playfair Display",serif}
-.card p{font-size:11px;line-height:1.8;opacity:.75}
-.card a{font-size:10px;border-bottom:1px solid #a71920;padding-bottom:9px;align-self:flex-start}
-.number{font-size:9px;letter-spacing:.15em;color:#a71920}
-.quote{background:#1d1e1f;color:white;text-align:center;padding:90px 20px}
-.quote p{font:400 clamp(30px,4vw,52px)/1.3 "Playfair Display",serif}
-.quote em{color:#d47b7f}
-.process{display:grid;grid-template-columns:1fr 2fr;gap:35px}
-.step{display:grid;grid-template-columns:65px 1fr;padding:24px 0;border-top:1px solid #dedbd5}
-.step strong{font:24px "Playfair Display",serif;color:#a71920}
-.step h3{font-size:14px;font-weight:500;margin:0 0 8px}
-.step p{font-size:11px;color:#777;line-height:1.8}
-.contact{background:#a71920;color:white;display:grid;grid-template-columns:1fr 1fr;gap:12%}
-.contact .eyebrow{color:#f1caca}
-.contact h2 em{color:#f1caca}
-.contact p{font-size:12px;line-height:1.8;color:#f1dede}
-form label{display:block;font-size:9px;letter-spacing:.12em;margin-bottom:20px}
-input{display:block;width:100%;padding:13px 0;background:transparent;border:0;border-bottom:1px solid #ffffff80;color:white;font:13px "DM Sans",sans-serif}
-input::placeholder{color:#ffffff99}
-form button{width:100%;padding:18px;background:white;color:#171717;border:0;font-weight:600;cursor:pointer}
-form small{display:block;font-size:9px;line-height:1.6;color:#f1dede;margin-top:12px}
-footer{padding:35px 6%;display:flex;justify-content:space-between;align-items:center;gap:20px}
-footer small{font-size:9px;color:#777}
-@media(max-width:800px){
- header{height:75px}nav{display:none}.hero{grid-template-columns:1fr;padding-top:35px}
- .visual{min-height:320px}.hero-bottom{font-size:7px;gap:12px}
- section{padding:70px 7%}.intro,.process{grid-template-columns:1fr;gap:20px}
- .heading{display:block}.cards{grid-template-columns:1fr}.card{min-height:280px}
- .contact{grid-template-columns:1fr;gap:30px}footer{flex-wrap:wrap}
+:root {
+    --bg: #f8f7f4;
+    --white: #fff;
+    --black: #171715;
+    --gray: #77756f;
+    --line: #dedbd4;
+    --red: #a91f2b;
+    --serif: "Playfair Display", Georgia, serif;
+    --sans: "DM Sans", Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--black);
+    font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.container {
+    width: min(1380px, 88%);
+    margin: auto;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gray);
+    margin-bottom: 22px;
+}
+
+.section-heading {
+    font-family: var(--serif);
+    font-size: clamp(36px, 4.5vw, 62px);
+    line-height: 1.12;
+    font-weight: 400;
+    letter-spacing: -1.5px;
+}
+
+.section-description {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 540px;
+    margin-top: 20px;
+}
+
+.red-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--red);
+    color: var(--black);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: .3s;
+}
+
+.red-link:hover {
+    color: var(--red);
+    gap: 28px;
+}
+
+/* HEADER */
+
+header {
+    height: 94px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6%;
+    background: var(--bg);
+    border-bottom: 1px solid rgba(0,0,0,.07);
+    position: relative;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    width: 190px;
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+.logo-fallback {
+    font-family: var(--serif);
+    font-size: 29px;
+    letter-spacing: 8px;
+    color: var(--red);
+}
+
+.menu-button {
+    border: 0;
+    background: none;
+    cursor: pointer;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.menu-icon {
+    width: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.menu-icon span {
+    width: 26px;
+    height: 1px;
+    background: var(--black);
+}
+
+.header-contact {
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--red);
+    padding-bottom: 7px;
+}
+
+/* FULLSCREEN MENU */
+
+.menu-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: #171715;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: .4s;
+}
+
+.menu-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.menu-close {
+    position: absolute;
+    top: 35px;
+    right: 6%;
+    background: none;
+    border: 0;
+    color: white;
+    font-size: 12px;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+.menu-links {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    text-align: center;
+}
+
+.menu-links a {
+    font-family: var(--serif);
+    font-size: clamp(30px, 4vw, 48px);
+    transition: .3s;
+}
+
+.menu-links a:hover {
+    color: #c33b46;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 720px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: #252522;
+    color: white;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: .72;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0,0,0,.72), rgba(0,0,0,.1));
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: min(1380px, 88%);
+    margin: auto;
+    padding-top: 50px;
+}
+
+.hero-location {
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    color: rgba(255,255,255,.75);
+}
+
+.hero h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(48px, 7vw, 92px);
+    line-height: 1.04;
+    max-width: 850px;
+    letter-spacing: -2px;
+}
+
+.hero-text {
+    max-width: 520px;
+    font-size: 14px;
+    line-height: 1.9;
+    color: rgba(255,255,255,.8);
+    margin-top: 30px;
+}
+
+.hero-actions {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.button-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--red);
+    color: white;
+    padding: 18px 30px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: .3s;
+}
+
+.button-primary:hover {
+    background: #821722;
+}
+
+.hero-secondary {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(255,255,255,.6);
+    padding-bottom: 8px;
+}
+
+/* FLEET */
+
+.fleet-section {
+    padding: 130px 0 120px;
+}
+
+.fleet-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 40px;
+    margin-bottom: 55px;
+}
+
+.fleet-slider {
+    position: relative;
+}
+
+.fleet-image {
+    height: 590px;
+    position: relative;
+    overflow: hidden;
+    background: #ddd;
+}
+
+.fleet-image img {
+    height: 100%;
+    transition: opacity .3s, transform .8s;
+}
+
+.fleet-image:hover img {
+    transform: scale(1.025);
+}
+
+.fleet-caption {
+    position: absolute;
+    bottom: 40px;
+    left: 45px;
+    color: white;
+    z-index: 2;
+}
+
+.fleet-caption small {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.fleet-caption h3 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 48px;
+    margin-top: 12px;
+}
+
+.fleet-caption p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+    text-transform: uppercase;
+}
+
+.fleet-image::after {
+    content: "";
+    position: absolute;
+    inset: 40% 0 0;
+    background: linear-gradient(transparent, rgba(0,0,0,.65));
+}
+
+.fleet-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 25px;
+}
+
+.fleet-numbers {
+    display: flex;
+    gap: 18px;
+}
+
+.fleet-numbers button {
+    border: 0;
+    background: none;
+    color: #aaa;
+    cursor: pointer;
+    font-size: 12px;
+    padding: 8px;
+}
+
+.fleet-numbers button.active {
+    color: var(--red);
+    border-bottom: 1px solid var(--red);
+}
+
+.fleet-arrows {
+    display: flex;
+    gap: 10px;
+}
+
+.fleet-arrows button {
+    width: 45px;
+    height: 45px;
+    border: 1px solid var(--line);
+    background: transparent;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.fleet-arrows button:hover {
+    background: var(--black);
+    color: white;
+}
+
+/* DIRECTIONS */
+
+.directions-section {
+    background: #efeee9;
+    padding: 125px 0;
+}
+
+.directions-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 40px;
+    margin-bottom: 65px;
+}
+
+.directions-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 70px;
+}
+
+.direction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 0;
+    border-top: 1px solid #d5d2ca;
+    transition: .3s;
+}
+
+.direction:hover {
+    color: var(--red);
+    padding-left: 10px;
+}
+
+.direction h3 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 25px;
+}
+
+.direction p {
+    font-size: 10px;
+    color: var(--gray);
+    margin-top: 8px;
+    letter-spacing: 1px;
+}
+
+.direction-arrow {
+    font-size: 22px;
+}
+
+/* PHILOSOPHY */
+
+.philosophy {
+    padding: 140px 0;
+}
+
+.philosophy-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.philosophy-image {
+    height: 650px;
+}
+
+.philosophy-image img {
+    height: 100%;
+}
+
+.philosophy-content .section-description {
+    margin-bottom: 35px;
+}
+
+.philosophy-point {
+    padding: 22px 0;
+    border-top: 1px solid var(--line);
+}
+
+.philosophy-point h3 {
+    font-family: var(--serif);
+    font-size: 23px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.philosophy-point p {
+    color: var(--gray);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* STANDARDS */
+
+.standards {
+    background: #1c1c1a;
+    color: white;
+    padding: 125px 0;
+}
+
+.standards-header {
+    text-align: center;
+    margin-bottom: 75px;
+}
+
+.standards-header .eyebrow {
+    color: #b8b5ae;
+}
+
+.standards-header .section-description {
+    margin-left: auto;
+    margin-right: auto;
+    color: #aaa;
+}
+
+.standards-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.standard-image {
+    height: 510px;
+}
+
+.standard-image img {
+    height: 100%;
+}
+
+.standard-content .number {
+    color: #b84b54;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.standard-content h3 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 48px;
+    margin-bottom: 25px;
+}
+
+.standard-content p {
+    color: #aaa;
+    line-height: 1.9;
+    font-size: 14px;
+    max-width: 440px;
+}
+
+.standard-tabs {
+    display: flex;
+    gap: 30px;
+    margin-top: 45px;
+    border-top: 1px solid #444;
+    padding-top: 22px;
+}
+
+.standard-tabs button {
+    background: none;
+    border: 0;
+    color: #777;
+    cursor: pointer;
+    font-size: 11px;
+    letter-spacing: 1px;
+    padding-bottom: 8px;
+}
+
+.standard-tabs button.active {
+    color: white;
+    border-bottom: 1px solid #c33b46;
+}
+
+/* SCENARIOS */
+
+.scenarios {
+    padding: 130px 0;
+}
+
+.scenarios-header {
+    margin-bottom: 60px;
+}
+
+.scenarios-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.scenario {
+    position: relative;
+    height: 430px;
+    overflow: hidden;
+    background: #333;
+    color: white;
+}
+
+.scenario img {
+    height: 100%;
+    transition: .8s;
+}
+
+.scenario:hover img {
+    transform: scale(1.06);
+}
+
+.scenario::after {
+    content: "";
+    position: absolute;
+    inset: 30% 0 0;
+    background: linear-gradient(transparent, rgba(0,0,0,.8));
+}
+
+.scenario-info {
+    position: absolute;
+    z-index: 2;
+    bottom: 32px;
+    left: 35px;
+}
+
+.scenario-info small {
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.scenario-info h3 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 35px;
+    margin-top: 12px;
+}
+
+.scenario-info p {
+    color: rgba(255,255,255,.75);
+    font-size: 12px;
+    margin-top: 10px;
+    max-width: 350px;
+    line-height: 1.7;
+}
+
+/* REVIEWS */
+
+.reviews {
+    background: #eeede8;
+    padding: 130px 0;
+}
+
+.reviews-inner {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.review-quote {
+    font-family: var(--serif);
+    font-size: 100px;
+    line-height: 1;
+    color: var(--red);
+    margin-top: 45px;
+}
+
+.review-text {
+    font-family: var(--serif);
+    font-size: clamp(23px, 3vw, 37px);
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.review-author {
+    margin-top: 35px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.review-author span {
+    display: block;
+    color: var(--gray);
+    margin-top: 10px;
+    letter-spacing: 1px;
+    text-transform: none;
+}
+
+/* FAQ */
+
+.faq-section {
+    padding: 130px 0;
+}
+
+.faq-layout {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 100px;
+}
+
+.faq-intro .section-description {
+    margin-bottom: 35px;
+}
+
+.faq-item {
+    border-bottom: 1px solid var(--line);
+}
+
+.faq-question {
+    width: 100%;
+    border: 0;
+    background: none;
+    padding: 25px 0;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-family: var(--serif);
+    font-size: 20px;
+}
+
+.faq-question span {
+    font-family: var(--sans);
+    font-size: 23px;
+    color: var(--red);
+    transition: .3s;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .4s ease;
+}
+
+.faq-answer p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.9;
+    padding: 0 35px 25px 0;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 180px;
+}
+
+.faq-item.active .faq-question span {
+    transform: rotate(45deg);
+}
+
+/* CONTACT */
+
+.contact-section {
+    min-height: 500px;
+    background:
+    linear-gradient(rgba(0,0,0,.62), rgba(0,0,0,.62)),
+    url("https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=2000&q=85") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.contact-content {
+    width: 90%;
+}
+
+.contact-content .section-heading {
+    font-size: clamp(40px, 6vw, 72px);
+}
+
+.contact-content p {
+    color: rgba(255,255,255,.8);
+    margin: 25px 0 35px;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #171715;
+    color: white;
+    padding: 85px 0 30px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 70px;
+}
+
+.footer-brand p {
+    color: #999;
+    font-size: 12px;
+    line-height: 1.9;
+    max-width: 280px;
+    margin-top: 25px;
+}
+
+.footer-column h4 {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    color: #aaa;
+}
+
+.footer-column a {
+    display: block;
+    color: #ddd;
+    font-size: 12px;
+    margin-bottom: 15px;
+    transition: .3s;
+}
+
+.footer-column a:hover {
+    color: #d65a64;
+}
+
+.footer-bottom {
+    border-top: 1px solid #383835;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    color: #888;
+    font-size: 10px;
+}
+
+/* MOBILE */
+
+@media(max-width: 900px) {
+    header {
+        height: 75px;
+        padding: 0 6%;
+    }
+
+    .header-contact {
+        display: none;
+    }
+
+    .hero {
+        min-height: 650px;
+    }
+
+    .fleet-top,
+    .directions-header {
+        display: block;
+    }
+
+    .fleet-top .red-link,
+    .directions-header .red-link {
+        margin-top: 25px;
+    }
+
+    .fleet-image {
+        height: 420px;
+    }
+
+    .philosophy-grid,
+    .standards-main,
+    .faq-layout {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .philosophy-image {
+        height: 430px;
+    }
+
+    .standard-image {
+        height: 350px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 600px) {
+    .container {
+        width: 88%;
+    }
+
+    .logo {
+        width: 140px;
+    }
+
+    .logo img {
+        width: 140px;
+    }
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .hero h1 {
+        font-size: 49px;
+    }
+
+    .hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .fleet-section,
+    .directions-section,
+    .philosophy,
+    .standards,
+    .scenarios,
+    .reviews,
+    .faq-section {
+        padding: 85px 0;
+    }
+
+    .fleet-image {
+        height: 360px;
+    }
+
+    .fleet-caption {
+        left: 22px;
+        bottom: 25px;
+    }
+
+    .fleet-caption h3 {
+        font-size: 34px;
+    }
+
+    .directions-grid,
+    .scenarios-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .scenario {
+        height: 350px;
+    }
+
+    .standard-content h3 {
+        font-size: 38px;
+    }
+
+    .standard-tabs {
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 20px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+    }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<a class="logo" href="#home">REDLINE</a>
-<nav>
-<a href="#services">Послуги</a>
-<a href="#about">Про нас</a>
-<a href="#process">Як це працює</a>
-<a href="#contact">Контакти</a>
-</nav>
-<a class="header-link" href="#contact">Замовити поїздку ↗</a>
+    <a href="#" class="logo">
+        <img src="redline-logo.png" alt="REDLINE"
+             onerror="this.style.display='none';this.parentElement.innerHTML='<span class=logo-fallback>REDLINE</span>'">
+    </a>
+
+    <button class="menu-button" id="menuOpen">
+        Меню
+        <span class="menu-icon">
+            <span></span>
+            <span></span>
+        </span>
+    </button>
+
+    <a href="#contact" class="header-contact">Організувати поїздку →</a>
 </header>
 
-<main id="home">
-<div class="hero">
-<div class="copy">
-<p class="eyebrow">ПЕРСОНАЛЬНІ ПОЇЗДКИ БЕЗ ЗАЙВОГО</p>
-<h1>Ваш маршрут.<br><em>Наш пріоритет.</em></h1>
-<p class="lead">Міжнародні та міжміські перевезення з увагою до кожної деталі. Комфортна дорога починається з правильного сервісу.</p>
-<a class="button" href="#contact">Замовити автомобіль <span>↗</span></a>
-</div>
-<div class="visual"><div class="visual-caption">REDLINE / PRIVATE TRANSFER</div></div>
-<div class="hero-bottom">
-<span>МІЖМІСЬКІ ПЕРЕВЕЗЕННЯ</span><b>●</b><span>МІЖНАРОДНІ МАРШРУТИ</span>
-</div>
+<div class="menu-overlay" id="menuOverlay">
+    <button class="menu-close" id="menuClose">Закрити ✕</button>
+    <nav class="menu-links">
+        <a href="#fleet">Автопарк</a>
+        <a href="#standards">Стандарти</a>
+        <a href="#scenarios">Сценарії</a>
+        <a href="#reviews">Відгуки</a>
+        <a href="#faq">Питання</a>
+        <a href="#philosophy">Філософія</a>
+        <a href="#directions">Напрямки</a>
+        <a href="#contact">Контакти</a>
+    </nav>
 </div>
 
-<section class="intro" id="about">
-<div class="eyebrow">01 / ПРО REDLINE</div>
-<div><p class="eyebrow">ПОДОРОЖУЙТЕ З КОМФОРТОМ</p>
-<h2>Не просто дістатися.<br><em>Приїхати з комфортом.</em></h2></div>
-<p class="aside">REDLINE — сервіс індивідуальних перевезень для тих, хто цінує свій час, спокій і передбачуваність у дорозі.</p>
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+    <img class="hero-image"
+         src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2200&q=90"
+         alt="Premium vehicle">
+
+    <div class="hero-content">
+        <div class="hero-location">Україна • Європа • Молдова</div>
+
+        <h1>Преміум таксі<br>та трансфер<br>з водієм</h1>
+
+        <p class="hero-text">
+            Персональні трансфери бізнес та преміум-класу
+            для тих, хто звик отримувати сервіс без компромісів.
+            Комфорт, точність і приватність у кожній поїздці.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#contact" class="button-primary">Організувати поїздку →</a>
+            <a href="#fleet" class="hero-secondary">Наш автопарк</a>
+        </div>
+    </div>
 </section>
 
-<section class="services" id="services">
-<div class="heading"><div><p class="eyebrow">НАШІ МОЖЛИВОСТІ</p>
-<h2>Маршрут, який<br><em>працює на вас.</em></h2></div>
-<p>Обирайте напрямок — про решту подбаємо ми.</p></div>
-<div class="cards">
-<article class="card"><span class="number">01</span><div><p>БЕЗ МЕЖ</p><h3>Міжнародні<br>перевезення</h3><p>Поїздки між країнами — зручний формат подорожі від дверей до дверей.</p><a href="#contact">Обговорити маршрут ↗</a></div></article>
-<article class="card"><span class="number">02</span><div><p>У ВАШОМУ РИТМІ</p><h3>Міжміські<br>перевезення</h3><p>Комфортні поїздки між містами для роботи, відпочинку та особистих справ.</p><a href="#contact">Обговорити маршрут ↗</a></div></article>
-<article class="card"><span class="number">03</span><div><p>ІНДИВІДУАЛЬНИЙ ПІДХІД</p><h3>Персональний<br>трансфер</h3><p>Погоджуємо час, місце подачі та деталі поїздки відповідно до ваших планів.</p><a href="#contact">Обговорити поїздку ↗</a></div></article>
-</div>
+<!-- FLEET -->
+
+<section class="fleet-section container" id="fleet">
+    <div class="fleet-top">
+        <div>
+            <div class="eyebrow">Рівень комфорту</div>
+            <h2 class="section-heading">Відчуйте,<br>який простір вам потрібен.</h2>
+            <p class="section-description">
+                Три настрої подорожі. Один стандарт сервісу.
+                Стримана елегантність або абсолютна тиша.
+            </p>
+        </div>
+
+        <a href="#contact" class="red-link">Обрати автомобіль →</a>
+    </div>
+
+    <div class="fleet-slider">
+        <div class="fleet-image">
+            <img id="fleetImage"
+                 src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1800&q=85"
+                 alt="Premium vehicle">
+
+            <div class="fleet-caption">
+                <small id="fleetNumber">01 / 03</small>
+                <h3 id="fleetName">Lexus ES</h3>
+                <p id="fleetClass">Бізнес-клас</p>
+            </div>
+        </div>
+
+        <div class="fleet-controls">
+            <div class="fleet-numbers">
+                <button class="active" data-car="0">01</button>
+                <button data-car="1">02</button>
+                <button data-car="2">03</button>
+            </div>
+
+            <div class="fleet-arrows">
+                <button id="fleetPrev">←</button>
+                <button id="fleetNext">→</button>
+            </div>
+        </div>
+    </div>
 </section>
 
-<div class="quote"><p>Хороша поїздка — це коли<br>ви <em>насолоджуєтесь дорогою,</em><br>а не думаєте про неї.</p></div>
+<!-- DIRECTIONS -->
 
-<section class="process" id="process">
-<div class="eyebrow">02 / ПРОСТО І ЗРУЧНО</div>
-<div><p class="eyebrow">ТРИ КРОКИ ДО ПОЇЗДКИ</p>
-<h2>Від запиту<br><em>до пункту призначення.</em></h2>
-<div class="step"><strong>01</strong><div><h3>Залишаєте запит</h3><p>Повідомте, звідки та куди плануєте їхати, а також бажану дату.</p></div></div>
-<div class="step"><strong>02</strong><div><h3>Узгоджуємо деталі</h3><p>Обговорюємо маршрут, час, умови та вартість поїздки.</p></div></div>
-<div class="step"><strong>03</strong><div><h3>Вирушаєте в дорогу</h3><p>У погоджений час автомобіль подається у визначене місце.</p></div></div>
-</div>
+<section class="directions-section" id="directions">
+    <div class="container">
+        <div class="directions-header">
+            <div>
+                <div class="eyebrow">Напрямки</div>
+                <h2 class="section-heading">Один автомобіль.<br>Десять напрямків.</h2>
+                <p class="section-description">
+                    Від Києва до сусідніх столиць і узбережжя —
+                    той самий стандарт сервісу.
+                </p>
+            </div>
+
+            <a href="#contact" class="red-link">Усі напрямки →</a>
+        </div>
+
+        <div class="directions-grid">
+            <a class="direction" href="#contact">
+                <div>
+                    <h3>Київ → Кишинів</h3>
+                    <p>≈ 470 км · 7–9 год</p>
+                </div>
+                <span class="direction-arrow">↗</span>
+            </a>
+
+            <a class="direction" href="#contact">
+                <div>
+                    <h3>Київ → Варшава</h3>
+                    <p>≈ 720 км · 10–13 год</p>
+                </div>
+                <span class="direction-arrow">↗</span>
+            </a>
+
+            <a class="direction" href="#contact">
+                <div>
+                    <h3>Київ → Краків</h3>
+                    <p>≈ 900 км · 13–16 год</p>
+                </div>
+                <span class="direction-arrow">↗</span>
+            </a>
+
+            <a class="direction" href="#contact">
+                <div>
+                    <h3>Київ → Одеса</h3>
+                    <p>≈ 480 км · 6–7 год</p>
+                </div>
+                <span class="direction-arrow">↗</span>
+            </a>
+
+            <a class="direction" href="#contact">
+                <div>
+                    <h3>Київ → Львів</h3>
+                    <p>≈ 540 км · 6–7,5 год</p>
+                </div>
+                <span class="direction-arrow">↗</span>
+            </a>
+
+            <a class="direction" href="#contact">
+                <div>
+                    <h3>Індивідуальний маршрут</h3>
+                    <p>За вашим запитом</p>
+                </div>
+                <span class="direction-arrow">↗</span>
+            </a>
+        </div>
+    </div>
 </section>
 
-<section class="contact" id="contact">
-<div><p class="eyebrow">ВАША НАСТУПНА ПОЇЗДКА ПОЧИНАЄТЬСЯ ТУТ</p>
-<h2>Куди<br><em>вирушаємо?</em></h2>
-<p>Розкажіть про свій маршрут — допоможемо спланувати поїздку.</p></div>
-<form id="request">
-<label>ВАШЕ ІМ’Я<input required name="name" placeholder="Як до вас звертатися?"></label>
-<label>НОМЕР ТЕЛЕФОНУ<input required name="phone" type="tel" placeholder="+380 ..."></label>
-<label>МАРШРУТ<input required name="route" placeholder="Звідки → Куди"></label>
-<button type="submit">Надіслати запит ↗</button>
-<small>Демонстраційна форма. Реальне надсилання заявок підключимо перед запуском.</small>
-</form>
+<!-- PHILOSOPHY -->
+
+<section class="philosophy container" id="philosophy">
+    <div class="philosophy-grid">
+        <div class="philosophy-image">
+            <img src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=1200&q=85"
+                 alt="Premium car interior">
+        </div>
+
+        <div class="philosophy-content">
+            <div class="eyebrow">Про сервіс</div>
+            <h2 class="section-heading">Приватний транспорт, продуманий до дрібниць.</h2>
+
+            <p class="section-description">
+                REDLINE — це преміальний трансфер із водієм
+                для тих, хто цінує точність, приватність
+                і передбачуваний рівень сервісу.
+            </p>
+
+            <div class="philosophy-point">
+                <h3>Персональний сервіс на кожному етапі</h3>
+                <p>Індивідуальний супровід поїздки від бронювання до завершення маршруту.</p>
+            </div>
+
+            <div class="philosophy-point">
+                <h3>Автомобілі представницького класу</h3>
+                <p>Підготовлені автомобілі, чистий салон і увага до деталей.</p>
+            </div>
+
+            <div class="philosophy-point">
+                <h3>Безпека, пунктуальність і приватність</h3>
+                <p>Професійний підхід до маршруту, часу та комфорту пасажира.</p>
+            </div>
+        </div>
+    </div>
 </section>
+
+<!-- STANDARDS -->
+
+<section class="standards" id="standards">
+    <div class="container">
+        <div class="standards-header">
+            <div class="eyebrow">Стандарт REDLINE</div>
+            <h2 class="section-heading">Стандарт, який не оголошують.</h2>
+            <p class="section-description">
+                Чотири принципи, які визначають кожну нашу поїздку.
+            </p>
+        </div>
+
+        <div class="standards-main">
+            <div class="standard-image">
+                <img id="standardImage"
+                     src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1200&q=85"
+                     alt="REDLINE service standard">
+            </div>
+
+            <div class="standard-content">
+                <div class="number" id="standardNumber">01</div>
+                <h3 id="standardTitle">Пунктуальність</h3>
+                <p id="standardText">
+                    Автомобіль прибуває завчасно.
+                    Ваш графік — наш пріоритет.
+                </p>
+
+                <div class="standard-tabs">
+                    <button class="active" data-standard="0">01</button>
+                    <button data-standard="1">02</button>
+                    <button data-standard="2">03</button>
+                    <button data-standard="3">04</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SCENARIOS -->
+
+<section class="scenarios container" id="scenarios">
+    <div class="scenarios-header">
+        <div class="eyebrow">Сценарії подорожей</div>
+        <h2 class="section-heading">Для будь-якої<br>вашої мети.</h2>
+        <p class="section-description">
+            Ми продумали кожну деталь для різних сценаріїв
+            вашого дня. Вам залишається лише обрати напрямок.
+        </p>
+    </div>
+
+    <div class="scenarios-grid">
+        <article class="scenario">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1100&q=85" alt="Airport">
+            <div class="scenario-info">
+                <small>01 —</small>
+                <h3>Аеропорт</h3>
+                <p>Зустріч, контроль рейсу та комфортний початок подорожі.</p>
+            </div>
+        </article>
+
+        <article class="scenario">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85" alt="Business">
+            <div class="scenario-info">
+                <small>02 —</small>
+                <h3>Бізнес</h3>
+                <p>Час для рішень, а не для керування автомобілем.</p>
+            </div>
+        </article>
+
+        <article class="scenario">
+            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1100&q=85" alt="Events">
+            <div class="scenario-info">
+                <small>03 —</small>
+                <h3>Особливі події</h3>
+                <p>Особливі моменти заслуговують на особливий сервіс.</p>
+            </div>
+        </article>
+
+        <article class="scenario">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1100&q=85" alt="Travel">
+            <div class="scenario-info">
+                <small>04 —</small>
+                <h3>Міжміські поїздки</h3>
+                <p>Комфорт, який залишається з вами на будь-якій відстані.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!-- REVIEWS -->
+
+<section class="reviews" id="reviews">
+    <div class="container reviews-inner">
+        <div class="eyebrow">Відгуки</div>
+        <h2 class="section-heading">Нам довіряють ті,<br>хто цінує свій час.</h2>
+
+        <p class="section-description" style="margin-left:auto;margin-right:auto;">
+            Ми прагнемо, щоб кожна поїздка ставала рекомендацією.
+        </p>
+
+        <div class="review-quote">“</div>
+
+        <p class="review-text">
+            Для мене головне — передбачуваність.
+            Автомобіль прибуває вчасно, водії ввічливі,
+            а в салоні комфортно та тихо.
+        </p>
+
+        <div class="review-author">
+            Відгук клієнта
+            <span>REDLINE Premium Transfers</span>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+
+<section class="faq-section container" id="faq">
+    <div class="faq-layout">
+        <div class="faq-intro">
+            <div class="eyebrow">FAQ</div>
+            <h2 class="section-heading">Питання, які виникають найчастіше.</h2>
+
+            <p class="section-description">
+                Відповіді на поширені питання про наш сервіс.
+            </p>
+
+            <a href="#contact" class="red-link">Зв'язатися з нами →</a>
+        </div>
+
+        <div class="faq-list">
+            <div class="faq-item active">
+                <button class="faq-question">
+                    Чи працюєте ви цілодобово?
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Так. Ми приймаємо замовлення цілодобово, включно з вихідними та святковими днями.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Як швидко можна замовити автомобіль?
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Можливість подачі залежить від наявності автомобіля та місця подачі. Рекомендуємо бронювати заздалегідь.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Чи можна замовити трансфер до аеропорту?
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Так. Можна замовити трансфер до аеропорту або зустріч після прибуття рейсу.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Чи доступні міжміські поїздки?
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Так. Ми організовуємо індивідуальні міжміські та міжнародні поїздки.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Які автомобілі доступні?
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Доступні автомобілі різних класів. Конкретну модель можна погодити під час бронювання.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Чи можна замовити водія погодинно?
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Так. Можна погодити погодинне замовлення автомобіля з водієм.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact-section" id="contact">
+    <div class="contact-content">
+        <div class="eyebrow" style="color:#ddd;">REDLINE PREMIUM TRANSFERS</div>
+        <h2 class="section-heading">Ваша наступна<br>подорож починається тут.</h2>
+        <p>Організуємо комфортну поїздку відповідно до ваших потреб.</p>
+        <a href="tel:+380000000000" class="button-primary">Зв'язатися з нами →</a>
+    </div>
+</section>
+
 </main>
 
+<!-- FOOTER -->
+
 <footer>
-<a class="logo" href="#home">REDLINE</a>
-<small>МІЖНАРОДНІ ТА МІЖМІСЬКІ ПЕРЕВЕЗЕННЯ</small>
-<small>© 2026 REDLINE. Усі права захищені.</small>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="redline-logo.png" alt="REDLINE"
+                         onerror="this.style.display='none';this.parentElement.innerHTML='<span class=logo-fallback>REDLINE</span>'">
+                </div>
+                <p>
+                    Преміальні трансфери та індивідуальні
+                    поїздки з увагою до кожної деталі.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Послуги</h4>
+                <a href="#scenarios">Аеропорт</a>
+                <a href="#scenarios">Бізнес</a>
+                <a href="#scenarios">Особливі події</a>
+                <a href="#scenarios">Міжміські поїздки</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Автомобілі</h4>
+                <a href="#fleet">Lexus ES</a>
+                <a href="#fleet">Mercedes-Benz E-Class</a>
+                <a href="#fleet">Mercedes-Benz S-Class</a>
+                <a href="#fleet">Автопарк</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Компанія</h4>
+                <a href="#philosophy">Про нас</a>
+                <a href="#standards">Стандарти</a>
+                <a href="#reviews">Відгуки</a>
+                <a href="#contact">Контакти</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 REDLINE. Усі права захищені.</span>
+            <span>Premium Transfers</span>
+        </div>
+    </div>
 </footer>
 
 <script>
-document.getElementById("request").addEventListener("submit",function(e){
-e.preventDefault();
-alert("Дякуємо! Це демонстраційна форма. Реальне надсилання заявок підключимо перед запуском.");
+
+/* MENU */
+
+const menuOverlay = document.getElementById("menuOverlay");
+
+document.getElementById("menuOpen").addEventListener("click", () => {
+    menuOverlay.classList.add("active");
 });
+
+document.getElementById("menuClose").addEventListener("click", () => {
+    menuOverlay.classList.remove("active");
+});
+
+document.querySelectorAll(".menu-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        menuOverlay.classList.remove("active");
+    });
+});
+
+
+/* FLEET SLIDER */
+
+const cars = [
+    {
+        name: "Lexus ES",
+        category: "Бізнес-клас",
+        image: "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1800&q=85"
+    },
+    {
+        name: "Mercedes-Benz E-Class",
+        category: "Бізнес-клас",
+        image: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1800&q=85"
+    },
+    {
+        name: "Mercedes-Benz S-Class",
+        category: "Преміум-клас",
+        image: "https://images.unsplash.com/photo-1618843479618-39c4b6d3e3d2?auto=format&fit=crop&w=1800&q=85"
+    }
+];
+
+let currentCar = 0;
+
+function showCar(index) {
+    currentCar = (index + cars.length) % cars.length;
+
+    document.getElementById("fleetImage").src = cars[currentCar].image;
+    document.getElementById("fleetName").textContent = cars[currentCar].name;
+    document.getElementById("fleetClass").textContent = cars[currentCar].category;
+    document.getElementById("fleetNumber").textContent =
+        "0" + (currentCar + 1) + " / 03";
+
+    document.querySelectorAll(".fleet-numbers button").forEach((button, i) => {
+        button.classList.toggle("active", i === currentCar);
+    });
+}
+
+document.getElementById("fleetPrev").addEventListener("click", () => {
+    showCar(currentCar - 1);
+});
+
+document.getElementById("fleetNext").addEventListener("click", () => {
+    showCar(currentCar + 1);
+});
+
+document.querySelectorAll(".fleet-numbers button").forEach(button => {
+    button.addEventListener("click", () => {
+        showCar(Number(button.dataset.car));
+    });
+});
+
+
+/* SERVICE STANDARDS */
+
+const standards = [
+    {
+        title: "Пунктуальність",
+        text: "Автомобіль прибуває завчасно. Ваш графік — наш пріоритет.",
+        image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+        title: "Конфіденційність",
+        text: "Ми поважаємо приватність кожного пасажира та кожної поїздки.",
+        image: "https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+        title: "Комфорт",
+        text: "Чистий салон, продумана атмосфера та увага до деталей.",
+        image: "https://images.unsplash.com/photo-1501066927591-314112b5888e?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+        title: "Безпека",
+        text: "Відповідальний підхід до автомобіля, водія та маршруту.",
+        image: "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=85"
+    }
+];
+
+document.querySelectorAll(".standard-tabs button").forEach(button => {
+    button.addEventListener("click", () => {
+        const index = Number(button.dataset.standard);
+        const item = standards[index];
+
+        document.getElementById("standardNumber").textContent =
+            "0" + (index + 1);
+
+        document.getElementById("standardTitle").textContent = item.title;
+        document.getElementById("standardText").textContent = item.text;
+        document.getElementById("standardImage").src = item.image;
+
+        document.querySelectorAll(".standard-tabs button").forEach((tab, i) => {
+            tab.classList.toggle("active", i === index);
+        });
+    });
+});
+
+
+/* FAQ */
+
+document.querySelectorAll(".faq-question").forEach(question => {
+    question.addEventListener("click", () => {
+        const item = question.parentElement;
+
+        document.querySelectorAll(".faq-item").forEach(other => {
+            if (other !== item) {
+                other.classList.remove("active");
+            }
+        });
+
+        item.classList.toggle("active");
+    });
+});
+
 </script>
+
 </body>
 </html>
