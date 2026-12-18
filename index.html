@@ -1520,7 +1520,7 @@ function showCar(index) {
     document.getElementById("fleetName").textContent = cars[currentCar].name;
     document.getElementById("fleetClass").textContent = cars[currentCar].category;
     document.getElementById("fleetNumber").textContent =
-        "0" + (currentCar + 1) + " / 03";
+        "0" + (currentCar + 1) + " / 06";
 
     document.querySelectorAll(".fleet-numbers button").forEach((button, i) => {
         button.classList.toggle("active", i === currentCar);
