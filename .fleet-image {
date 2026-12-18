@@ -337,11 +337,12 @@ header {
     background: #ddd;
 }
 
-.fleet-image img {
-    height: 100%;
-    transition: opacity .3s, transform .8s;
+.fleet-image {
+    height: 590px;
+    position: relative;
+    overflow: hidden;
+    background: #e8e7e3;
 }
-
 .fleet-image:hover img {
     transform: scale(1.025);
 }
